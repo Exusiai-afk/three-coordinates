@@ -1,0 +1,8 @@
+.lake/
+*.olean
+*.ilean
+*.lrat
+clauses?.txt
+vars?.txt
+__pycache__/
+
